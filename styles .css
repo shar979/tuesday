@@ -1,0 +1,44 @@
+body{
+    font-family: sans-serif;
+    text-align : center;
+    background: linear-gradient(green,yellowgreen);
+}
+    
+
+h1 {
+    font-size: medium;
+    color: #333;
+}
+.meme {
+    font-size: 20px;
+    margin: 20px;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: greenyellow;
+    color: black;
+    border: none;
+    border-radius: 5px;
+}
+p{
+    color: white;
+}
+button:hover {
+    background-color:orange;
+}
+.div{ transition: transform 0.3s ease;
+
+    padding-top: 90px;
+    margin-left: 30%;
+    margin-right: 30%;
+    height: 40vh;
+    margin-top: 10%;
+    border-radius: 30px;
+    background-color: #333;
+}
+.div:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
